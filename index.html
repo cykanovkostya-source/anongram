@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Скачать Android-приложение Anongram.">
+<meta name="theme-color" content="#0a0d22">
+<title>Скачать Anongram</title>
+<style>
+  :root { --bg:#0a0d22; --surface:#121736; --line:#28305e; --text:#f2f4ff; --muted:#a5add4; --ice:#6fe0ff; --blue:#5b8cff; --violet:#a58bff; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { min-height: 100vh; background: radial-gradient(900px 600px at 80% 0, #222b6b, transparent 70%), var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { width: min(1000px, 100% - 32px); min-height: 100vh; margin: 0 auto; display: flex; flex-direction: column; }
+  header { display: flex; align-items: center; gap: 12px; padding: 22px 0; font-size: 20px; font-weight: 750; }
+  svg { display: block; flex-shrink: 0; }
+  main { flex: 1; display: grid; align-content: center; gap: 56px; padding: 32px 0 56px; }
+  .hero { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 48px; }
+  h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.05; letter-spacing: -.035em; margin-bottom: 20px; }
+  .lead { color: var(--muted); font-size: 18px; max-width: 44ch; margin-bottom: 28px; }
+  .panel { min-height: 370px; display: grid; place-items: center; padding: 30px 22px; text-align: center; background: linear-gradient(160deg, #171d46, var(--surface)); border: 1px solid var(--line); border-radius: 32px; box-shadow: 0 24px 50px rgba(0,0,0,.35); }
+  .state { width: 100%; animation: appear .45s ease both; }
+  @keyframes appear { from { opacity: 0; transform: translateY(14px); } }
+  .logo-big { margin: 0 auto 26px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 12px 24px; border: 1px solid var(--line); border-radius: 16px; background: transparent; color: var(--text); font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; transition: transform .2s, border-color .2s, filter .2s; }
+  .btn:hover { transform: translateY(-2px); border-color: var(--ice); }
+  .btn:active { transform: scale(.97); }
+  .btn:focus-visible { outline: 3px solid var(--ice); outline-offset: 3px; }
+  .primary { width: 100%; border: 0; background: linear-gradient(105deg, var(--ice), var(--blue) 55%, var(--violet)); color: #070b20; font-size: 18px; }
+  .primary:hover { filter: brightness(1.12); }
+  .ring { position: relative; width: 210px; height: 210px; margin: 0 auto 18px; }
+  .ring svg { transform: rotate(-90deg); }
+  .ring circle { fill: none; stroke-width: 8; }
+  .number { position: absolute; inset: 0; display: grid; place-items: center; font-size: 76px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .check { width: 112px; height: 112px; margin: 0 auto 24px; border-radius: 50%; border: 3px solid var(--ice); display: grid; place-items: center; color: var(--ice); animation: pop .55s cubic-bezier(.2,1.6,.4,1) both; }
+  @keyframes pop { from { transform: scale(.4); opacity: 0; } }
+  .note { color: var(--muted); font-size: 14px; margin-top: 14px; }
+  .warning { color: #ffd08a; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .cards article { border: 1px solid var(--line); border-radius: 20px; padding: 22px; }
+  .cards h2 { font-size: 17px; margin-bottom: 6px; }
+  .cards p { color: var(--muted); font-size: 15px; }
+  footer { border-top: 1px solid var(--line); padding: 20px 0 calc(20px + env(safe-area-inset-bottom)); color: var(--muted); text-align: center; }
+  @media (max-width: 760px) {
+    main { gap: 36px; padding-top: 8px; }
+    .hero { grid-template-columns: minmax(0, 1fr); gap: 30px; text-align: center; }
+    .lead { margin-inline: auto; }
+    .cards { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6fe0ff"/><stop offset="1" stop-color="#a58bff"/></linearGradient>
+  </defs>
+  <symbol id="logo" viewBox="0 0 64 64">
+    <rect width="64" height="64" rx="18" fill="url(#grad)"/>
+    <path d="M32 12 50 20v13c0 10-7 16-18 20-11-4-18-10-18-20V20Z" fill="#0a0d22"/>
+    <path d="m22 42 10-23 10 23-10-6Z" fill="#6fe0ff"/>
+  </symbol>
+</svg>
+
+<div class="wrap">
+  <header><svg width="40" height="40" aria-hidden="true"><use href="#logo"/></svg>Anongram</header>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Скачать Anongram</h1>
+        <p class="lead">Android-приложение Anongram: приватная версия Telegram с собственным оформлением и возможностями.</p>
+        <a class="btn" href="https://t.me/Anongramtips" target="_blank" rel="noopener noreferrer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13.2l-4.8-1.5c-1-.3-1-1 .2-1.5L20.6 2.9c.9-.3 1.6.2 1.3 1.4Z"/></svg>
+          Telegram-канал
+        </a>
+      </div>
+      <div class="panel">
+        <div class="state" id="idle">
+          <svg class="logo-big" width="132" height="132" aria-hidden="true"><use href="#logo"/></svg>
+          <button class="btn primary" id="startButton" type="button">Скачать Anongram</button>
+          <p class="note">Приложение для Android</p>
+          <noscript><p class="note warning">Для скачивания включите JavaScript.</p></noscript>
+        </div>
+        <div class="state" id="counting" hidden>
+          <div class="ring" aria-hidden="true">
+            <svg width="210" height="210" viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="52" stroke="#28305e"/>
+              <circle id="progress" cx="60" cy="60" r="52" stroke="url(#grad)" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+            </svg>
+            <span class="number" id="number">10</span>
+          </div>
+          <p role="status">Готовим кнопку скачивания</p>
+        </div>
+        <div class="state" id="done" hidden>
+          <div class="check"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></div>
+          <a class="btn primary" id="downloadLink" href="#">Скачать APK</a>
+          <p class="note" id="message" role="status">Нажмите, чтобы начать скачивание.</p>
+        </div>
+      </div>
+    </section>
+    <section class="cards" aria-label="О приложении">
+      <article><h2>Приватная версия Telegram</h2><p>Привычный формат общения в отдельном приложении.</p></article>
+      <article><h2>Отдельный проект</h2><p>Собственное оформление и внутренняя система.</p></article>
+      <article><h2>Новости проекта</h2><p>Следите за ними в Telegram-канале Anongram.</p></article>
+    </section>
+  </main>
+  <footer>Anongram, 2026</footer>
+</div>
+
+<script>
+  "use strict";
+
+  // ЗАМЕНИТЕ на прямую ссылку на APK из GitHub Releases
+  const DOWNLOAD_URL = "ВСТАВЬ_ССЫЛКУ_НА_APK";
+
+  const DURATION = 10000;
+  const byId = (id) => document.getElementById(id);
+  const isLinkReady = DOWNLOAD_URL.startsWith("https://");
+  const link = byId("downloadLink");
+  const message = byId("message");
+  let started = false;
+
+  function showMissingLink() {
+    message.textContent = "Ссылка на APK не настроена. Владельцу сайта нужно вставить прямую https-ссылку в DOWNLOAD_URL.";
+    message.classList.add("warning");
+  }
+
+  function finish() {
+    byId("counting").hidden = true;
+    byId("done").hidden = false;
+    if (isLinkReady) {
+      link.href = DOWNLOAD_URL;
+    } else {
+      showMissingLink();
+    }
+    link.focus({ preventScroll: true });
+  }
+
+  function startCountdown() {
+    if (started) return; // второй таймер запустить нельзя
+    started = true;
+    byId("idle").hidden = true;
+    byId("counting").hidden = false;
+    const startTime = performance.now();
+
+    function frame() {
+      const passed = Math.min(performance.now() - startTime, DURATION);
+      byId("number").textContent = Math.ceil((DURATION - passed) / 1000);
+      byId("progress").style.strokeDashoffset = 100 - (passed / DURATION) * 100;
+      if (passed < DURATION) {
+        requestAnimationFrame(frame);
+      } else {
+        finish();
+      }
+    }
+    frame();
+  }
+
+  byId("startButton").addEventListener("click", startCountdown);
+
+  link.addEventListener("click", (event) => {
+    if (!isLinkReady) {
+      event.preventDefault();
+      showMissingLink();
+      return;
+    }
+    message.textContent = "Если скачивание не началось, откройте сайт в обычном браузере и нажмите ещё раз.";
+  });
+</script>
+</body>
+</html>
